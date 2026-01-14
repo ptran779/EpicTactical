@@ -1,0 +1,33 @@
+{
+  "collider": {
+    "number": 3,
+    "size": [
+      0.4,
+      0.4,
+      0.4
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "livingmotion_modifier": {
+    "common": {
+      "idle": "epictactical:biped/hold",
+      "run": "epictactical:biped/hold_two_hand",
+      "sneak": "epictactical:biped/aim",
+      "walk": "epictactical:biped/hold",
+      "swim": "epictactical:biped/aim",
+      "kneel": "epictactical:biped/aim",
+      "sit": "epictactical:biped/hold",
+      "fall": "epictactical:biped/fall"
+    }
+  },
+  "styles": {
+    "default": "ranged",
+    "cases": []
+  },
+  "category": "ranged",
+  "usable_in_offhand": false
+}
